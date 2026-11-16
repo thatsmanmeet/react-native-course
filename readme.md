@@ -27,7 +27,8 @@ In this series, you will learn how to build production-ready, cross-platform And
 react-native-course/
 ├── 01_intro/               # Introduction, Architecture & Expo Setup
 ├── 02_basic_components/    # Core Components (View, Text, Image, Inputs, etc.)
-└── 03_styling/             # Styling Strategies (Inline Styles vs StyleSheet API)
+├── 03_styling/             # Styling Strategies (Inline Styles vs StyleSheet API)
+└── 04_flexbox/             # Flexbox Layouts (Main/Cross Axis, Alignment & Proportions)
 ```
 
 ---
@@ -79,6 +80,24 @@ Structuring and managing styles in React Native, comparing Inline Styles against
   * **Component Walkthrough:** Direct comparison between `InlineCard.tsx` and `StyleCard.tsx`.
 
 👉 **[View Full Episode Notes & Code Examples](./03_styling/README.md)**
+
+---
+
+### Episode 04: Flexbox Layout System in React Native
+📂 **Folder:** [`04_flexbox/`](./04_flexbox/README.md)
+
+Mastering mobile UI layouts with Flexbox: axes orientation, container alignment rules, the `stretch` gotcha, and proportional child scaling.
+
+* **Key Topics Covered:**
+  * **React Native vs. Web Flexbox:** Yoga layout engine, default `flexDirection: 'column'`, and unitless dimensions.
+  * **Main Axis vs. Cross Axis:** How the primary axis shifts between `column` and `row`.
+  * **`justifyContent`:** Distributing items along the main axis (`flex-start`, `center`, `flex-end`, `space-between`, `space-around`, `space-evenly`).
+  * **`alignItems`:** Cross-axis alignment (`flex-start`, `center`, `flex-end`, `stretch`).
+  * **The "Stretch Gotcha":** Why children must omit fixed cross-axis dimensions (height in row, width in column) for `stretch` to take effect.
+  * **Space Distribution with `flex`:** Dividing available space with ratio shares (`flex: 1, 1, 1`, `1: 2: 1`, `1: 2: 3`) and mixing fixed sizes with flex items.
+  * **`alignSelf` & `gap`:** Item-level alignment overrides and container spacing.
+
+👉 **[View Full Episode Notes & Visual Diagram](./04_flexbox/README.md)**
 
 ---
 
