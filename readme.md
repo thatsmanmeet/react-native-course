@@ -28,7 +28,8 @@ react-native-course/
 ├── 01_intro/               # Introduction, Architecture & Expo Setup
 ├── 02_basic_components/    # Core Components (View, Text, Image, Inputs, etc.)
 ├── 03_styling/             # Styling Strategies (Inline Styles vs StyleSheet API)
-└── 04_flexbox/             # Flexbox Layouts (Main/Cross Axis, Alignment & Proportions)
+├── 04_flexbox/             # Flexbox Layouts (Main/Cross Axis, Alignment & Proportions)
+└── 05_lists/               # Rendering Lists & Performance (ScrollView + map vs FlatList)
 ```
 
 ---
@@ -98,6 +99,22 @@ Mastering mobile UI layouts with Flexbox: axes orientation, container alignment 
   * **`alignSelf` & `gap`:** Item-level alignment overrides and container spacing.
 
 👉 **[View Full Episode Notes & Visual Diagram](./04_flexbox/README.md)**
+
+---
+
+### Episode 05: Lists & Performance: ScrollView vs. FlatList
+📂 **Folder:** [`05_lists/`](./05_lists/README.md)
+
+Rendering dynamic lists efficiently in React Native by comparing the traditional `ScrollView` + `.map()` approach against React Native's virtualized `FlatList`.
+
+* **Key Topics Covered:**
+  * **`ScrollView` + `.map()` (The React Web Way):** Familiar syntax, but renders every item at once and causes high memory usage on large lists.
+  * **`FlatList` (The React Native Way):** Purpose-built list component for large datasets.
+  * **Virtualization & Memory:** How `FlatList` only mounts visible viewport items plus a small buffer, unmounting off-screen items during scroll.
+  * **Core `FlatList` Props:** Configuring `data`, `renderItem`, `keyExtractor`, and `showsVerticalScrollIndicator`.
+  * **Practical Menu App:** Rendering a 200-item food menu (`src/data.ts`) with reusable `StyleCard` components.
+
+👉 **[View Full Episode Notes, Visual Diagram & Code Examples](./05_lists/README.md)**
 
 ---
 
