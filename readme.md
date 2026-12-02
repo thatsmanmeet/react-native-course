@@ -29,7 +29,8 @@ react-native-course/
 ├── 02_basic_components/    # Core Components (View, Text, Image, Inputs, etc.)
 ├── 03_styling/             # Styling Strategies (Inline Styles vs StyleSheet API)
 ├── 04_flexbox/             # Flexbox Layouts (Main/Cross Axis, Alignment & Proportions)
-└── 05_lists/               # Rendering Lists & Performance (ScrollView + map vs FlatList)
+├── 05_lists/               # Rendering Lists & Performance (ScrollView + map vs FlatList)
+└── 06_safearea/            # Safe Areas (Insets, Notches & System UI)
 ```
 
 ---
@@ -115,6 +116,22 @@ Rendering dynamic lists efficiently in React Native by comparing the traditional
   * **Practical Menu App:** Rendering a 200-item food menu (`src/data.ts`) with reusable `StyleCard` components.
 
 👉 **[View Full Episode Notes, Visual Diagram & Code Examples](./05_lists/README.md)**
+
+---
+
+### Episode 06: Safe Areas in React Native
+📂 **Folder:** [`06_safearea/`](./06_safearea/README.md)
+
+Protecting mobile layouts from device system UI by using safe-area context, insets, and viewport-aware padding.
+
+* **Key Topics Covered:**
+  * **Safe Areas:** Understanding status bars, notches, rounded corners, home indicators, and navigation bars.
+  * **`useSafeAreaInsets`:** Reading `top`, `bottom`, `left`, and `right` values for fine-grained layout control.
+  * **`SafeAreaView`:** Wrapping full screens in a container that automatically respects device boundaries.
+  * **Dynamic Insets:** Adapting padding to each phone rather than using fixed screen offsets.
+  * **Practical Full-Screen Layout:** Keeping a network image clear of unsafe system regions.
+
+👉 **[View Full Episode Notes, Visual Diagram & Code Examples](./06_safearea/README.md)**
 
 ---
 
